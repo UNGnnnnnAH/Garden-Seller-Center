@@ -7,6 +7,5 @@ frontend/dist/
 dist/
 .vscode/
 .idea/
-PROJECT_BLUEPRINT.md
 启动指令.txt
 start.ps1
